@@ -1,1 +1,4 @@
 date,agent,version,change_made,test_set,n_cases,recall,precision,consistency,traceability,cost_usd,minutes,notes
+2026-12-29,three-way-match,v1,baseline,three_way_match dev,40,100.0%,100.0%,,100.0%,,,"12/12 exceptions, 0 false positives, accuracy 40/40; model: Opus 5.6 High; run in Claude chat"
+2026-12-29,three-way-match,v2,"model: Haiku 5.5 Medium",three_way_match dev,40,100.0%,100.0%,,100.0%,,,"12/12 exceptions, 0 clean sets flagged, accuracy 40/40; 15 rows for 12 exceptions (SET006, SET032, SET036 have 2 rows), counted once per set and type; by row precision would be 80%"
+2026-12-29,three-way-match,v3,"SKILL.md: one row per set per exception type, quantity row shows ordered/received/billed",three_way_match dev,40,100.0%,100.0%,,100.0%,,,"Haiku 5.5 Medium; 12/12 exceptions in 12 rows, accuracy 40/40"

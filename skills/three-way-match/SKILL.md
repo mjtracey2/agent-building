@@ -33,6 +33,7 @@ The three-way match test verifies consistency in unit price, quantity, and vendo
 # Output format:
 PO Number | Invoice Number | Exception Type | Expected Value | Actual Value | Evidence
 
+One row per set per exception type. For a quantity exception, show ordered, received and billed quantities in that row.
 Cite the set number, document number and field for both values, e.g. SET012: INV-1042 unit price vs PO-0311 unit price.
 
 # Do Not:

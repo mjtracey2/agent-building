@@ -1,0 +1,16 @@
+set_id,expected_type,invoice_number,case_note
+SET101,Needs review,INV-52001,blank invoice unit price
+SET102,Price,INV-52002,"price +2.1%, just over"
+SET103,None,INV-004817,original of the duplicate
+SET104,Needs review,INV-52004,vendor misspelled on invoice
+SET105,Needs review,INV-52005,blank received quantity
+SET106,None,INV-52006,"price -2.0% exactly, not an exception"
+SET107,Duplicate invoice,INV4817,duplicate with reformatted invoice number
+SET108,Needs review,INV-52008,blank vendor on receiving report
+SET109,Vendor mismatch,INV-52009,"similar name, different company"
+SET110,None,INV-004817,"same invoice number, different vendor, not a duplicate"
+SET111,Needs review,INV-52011,blank invoice quantity
+SET112,None,INV-52012,"ending written without period, capitals"
+SET113,Needs review,INV-52013,two problems: blank price and short delivery
+SET113,Quantity,INV-52013,two problems: blank price and short delivery
+SET114,None,INV-52014,clean
