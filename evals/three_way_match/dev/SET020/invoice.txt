@@ -1,0 +1,8 @@
+INVOICE
+Invoice Number: INV-533020
+PO Number: PO-4020
+Invoice Date: 2027-02-11
+Vendor: Northgate Office Supply Ltd.
+Item: Hex bolts, pail
+Quantity: 140
+Unit Price: $170.00

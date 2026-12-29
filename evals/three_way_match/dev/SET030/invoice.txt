@@ -1,0 +1,8 @@
+INVOICE
+Invoice Number: INV-779030
+PO Number: PO-4030
+Invoice Date: 2027-02-17
+Vendor: Pinehurst Safety Products Inc.
+Item: Hex bolts, pail
+Quantity: 185
+Unit Price: $10.20

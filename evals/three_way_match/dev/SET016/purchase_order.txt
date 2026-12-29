@@ -1,0 +1,8 @@
+PURCHASE ORDER
+PO Number: PO-4016
+Date: 2027-01-10
+Vendor: Riverbend Packaging Inc.
+Item: Copy paper, case
+Quantity: 160
+Unit Price: $360.00
+Payment Terms: Net 30

@@ -1,0 +1,8 @@
+PURCHASE ORDER
+PO Number: PO-4020
+Date: 2027-02-02
+Vendor: Northgate Office Supply Ltd.
+Item: Hex bolts, pail
+Quantity: 140
+Unit Price: $170.00
+Payment Terms: Net 30

@@ -1,0 +1,8 @@
+PURCHASE ORDER
+PO Number: PO-4006
+Date: 2027-02-10
+Vendor: Northgate Office Supply Ltd.
+Item: LED panel light
+Quantity: 195
+Unit Price: $150.00
+Payment Terms: Net 30

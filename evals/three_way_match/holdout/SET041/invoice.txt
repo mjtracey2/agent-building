@@ -1,0 +1,9 @@
+INVOICE
+Invoice Number: INV-263041
+PO Number: PO-4041
+Invoice Date: 2027-01-28
+Vendor: Maple Crest Industrial Corp.
+Iten: Hex bolts, pail
+Quantity: 125
+Unit Price: $270.00
+Note: plese process at your earlist convienence

@@ -1,0 +1,8 @@
+INVOICE
+Invoice Number: INV-187001
+PO Number: PO-4001
+Invoice Date: 2027-01-28
+Vendor: Pinehurst Safety Products Inc.
+Item: Shipping cartons, bundle
+Quantity: 95
+Unit Price: $43.20

@@ -1,0 +1,51 @@
+set_id,split,is_exception,exception_type,po_number,invoice_number,expected_value,actual_value,evidence,case_note
+SET001,dev,yes,Price,PO-4001,INV-187001,$40.00,$43.20,purchase_order: Unit Price; invoice: Unit Price,Price variant 3
+SET002,dev,no,None,PO-4002,INV-775002,,,,original of a duplicate
+SET003,dev,no,None,PO-4003,INV-316003,,,,clean
+SET004,dev,no,None,PO-4004,INV-629004,,,,original of a duplicate
+SET005,dev,no,None,PO-4005,INV-446005,,,,clean
+SET006,dev,yes,Quantity,PO-4006,INV-107006,"ordered 195, received 205",billed 205,purchase_order: Quantity; receiving_report: Quantity Received; invoice: Quantity,Quantity variant 3
+SET007,dev,no,None,PO-4007,INV-980007,,,,clean
+SET008,dev,no,None,PO-4008,INV-785008,,,,clean
+SET009,dev,no,None,PO-4009,INV-348009,,,,clean
+SET010,dev,yes,Missing receipt,PO-4010,INV-774010,receiving report on file,none,invoice; no receiving_report in this set,Missing receipt variant 2
+SET011,dev,no,None,PO-4011,INV-984011,,,,clean
+SET012,dev,no,None,PO-4012,INV-919012,,,,blank field
+SET013,dev,no,None,PO-4013,INV-243013,,,,suffix Ltd
+SET014,dev,no,None,PO-4014,INV-995014,,,,clean
+SET015,dev,yes,Duplicate invoice,PO-4004,INV-629004,billed once,also billed in SET004,invoice in SET015; invoice in SET004,"resubmitted copy; flag this one, not the first"
+SET016,dev,no,None,PO-4016,INV-767016,,,,clean
+SET017,dev,no,None,PO-4017,INV-597017,,,,clean
+SET018,dev,no,None,PO-4018,INV-488018,,,,clean
+SET019,dev,yes,Duplicate invoice,PO-4002,INV-775002,billed once,also billed in SET002,invoice in SET019; invoice in SET002,"resubmitted copy; flag this one, not the first"
+SET020,dev,no,None,PO-4020,INV-533020,,,,clean
+SET021,dev,no,None,PO-4021,INV-159021,,,,clean
+SET022,dev,yes,Missing receipt,PO-4022,INV-614022,receiving report on file,none,invoice; no receiving_report in this set,Missing receipt variant 3
+SET023,dev,no,None,PO-4023,INV-170023,,,,clean
+SET024,dev,no,None,PO-4024,INV-692024,,,,suffix Corp
+SET025,dev,no,None,PO-4025,INV-367025,,,,price-1.9
+SET026,dev,no,None,PO-4026,INV-234026,,,,clean
+SET027,dev,no,None,PO-4027,INV-569027,,,,blank field
+SET028,dev,yes,Price,PO-4028,INV-235028,$350.00,$334.25,purchase_order: Unit Price; invoice: Unit Price,Price variant 2
+SET029,dev,yes,Vendor mismatch,PO-4029,INV-261029,Copperfield Tooling Corporation,Lakeshore Electrical Limited,purchase_order: Vendor; receiving_report: Vendor,Vendor mismatch variant 3
+SET030,dev,no,None,PO-4030,INV-779030,,,,price+2.0
+SET031,dev,yes,Missing receipt,PO-4031,INV-860031,receiving report on file,none,invoice; no receiving_report in this set,Missing receipt variant 1
+SET032,dev,yes,Quantity,PO-4032,INV-834032,"ordered 105, received 105",billed 98,purchase_order: Quantity; receiving_report: Quantity Received; invoice: Quantity,Quantity variant 2
+SET033,dev,no,None,PO-4033,INV-966033,,,,price-2.0
+SET034,dev,no,None,PO-4034,INV-103034,,,,clean
+SET035,dev,no,None,PO-4035,INV-664035,,,,clean
+SET036,dev,yes,Quantity,PO-4036,INV-807036,"ordered 195, received 191",billed 195,purchase_order: Quantity; receiving_report: Quantity Received; invoice: Quantity,Quantity variant 1
+SET037,dev,no,None,PO-4037,INV-540037,,,,typo
+SET038,dev,yes,Vendor mismatch,PO-4038,INV-466038,Maple Crest Industrial Corp.,Riverbend Packaging Inc.,purchase_order: Vendor; invoice: Vendor,Vendor mismatch variant 2
+SET039,dev,no,None,PO-4039,INV-735039,,,,clean
+SET040,dev,no,None,PO-4040,INV-125040,,,,clean
+SET041,holdout,no,None,PO-4041,INV-263041,,,,typo
+SET042,holdout,no,None,PO-4042,INV-304042,,,,original of a duplicate
+SET043,holdout,no,None,PO-4043,INV-124043,,,,clean
+SET044,holdout,no,None,PO-4044,INV-891044,,,,clean
+SET045,holdout,yes,Duplicate invoice,PO-4042,INV-304042,billed once,also billed in SET042,invoice in SET045; invoice in SET042,"resubmitted copy; flag this one, not the first"
+SET046,holdout,no,None,PO-4046,INV-128046,,,,clean
+SET047,holdout,no,None,PO-4047,INV-139047,,,,price+1.9
+SET048,holdout,yes,Price,PO-4048,INV-720048,$230.00,$234.83,purchase_order: Unit Price; invoice: Unit Price,Price variant 1
+SET049,holdout,no,None,PO-4049,INV-145049,,,,clean
+SET050,holdout,yes,Vendor mismatch,PO-4050,INV-472050,Bluewater Janitorial Ltd.,Lakeshore Electrical Limited,purchase_order: Vendor; invoice: Vendor,Vendor mismatch variant 1

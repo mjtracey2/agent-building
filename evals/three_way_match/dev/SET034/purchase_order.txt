@@ -1,0 +1,8 @@
+PURCHASE ORDER
+PO Number: PO-4034
+Date: 2027-01-21
+Vendor: Northgate Office Supply Ltd.
+Item: Copy paper, case
+Quantity: 45
+Unit Price: $280.00
+Payment Terms: Net 30

@@ -1,0 +1,8 @@
+INVOICE
+Invoice Number: INV-128046
+PO Number: PO-4046
+Invoice Date: 2027-02-07
+Vendor: Pinehurst Safety Products Inc.
+Item: Floor cleaner, drum
+Quantity: 130
+Unit Price: $330.00

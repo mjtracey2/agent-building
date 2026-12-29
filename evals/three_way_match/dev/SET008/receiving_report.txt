@@ -1,0 +1,8 @@
+RECEIVING REPORT
+Report Number: RR-7008
+PO Number: PO-4008
+Date Received: 2027-01-26
+Vendor: Copperfield Tooling Corporation
+Item: Hex bolts, pail
+Quantity Received: 40
+Received By: Warehouse

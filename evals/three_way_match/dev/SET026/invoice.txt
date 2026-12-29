@@ -1,0 +1,8 @@
+INVOICE
+Invoice Number: INV-234026
+PO Number: PO-4026
+Invoice Date: 2027-01-29
+Vendor: Lakeshore Electrical Limited
+Item: Toner cartridge
+Quantity: 120
+Unit Price: $160.00

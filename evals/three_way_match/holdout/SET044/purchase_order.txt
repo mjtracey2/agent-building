@@ -1,0 +1,8 @@
+PURCHASE ORDER
+PO Number: PO-4044
+Date: 2027-01-21
+Vendor: Lakeshore Electrical Limited
+Item: Shipping cartons, bundle
+Quantity: 145
+Unit Price: $220.00
+Payment Terms: Net 30

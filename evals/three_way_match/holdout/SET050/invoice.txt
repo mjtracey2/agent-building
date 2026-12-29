@@ -1,0 +1,8 @@
+INVOICE
+Invoice Number: INV-472050
+PO Number: PO-4050
+Invoice Date: 2027-02-16
+Vendor: Lakeshore Electrical Limited
+Item: LED panel light
+Quantity: 20
+Unit Price: $340.00

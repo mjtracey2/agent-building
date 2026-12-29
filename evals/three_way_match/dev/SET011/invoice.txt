@@ -1,0 +1,8 @@
+INVOICE
+Invoice Number: INV-984011
+PO Number: PO-4011
+Invoice Date: 2027-02-08
+Vendor: Bluewater Janitorial Ltd.
+Item: Safety glasses, box
+Quantity: 130
+Unit Price: $280.00

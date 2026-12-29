@@ -1,0 +1,8 @@
+INVOICE
+Invoice Number: INV-367025
+PO Number: PO-4025
+Invoice Date: 2027-02-19
+Vendor: Northgate Office Supply Ltd.
+Item: Floor cleaner, drum
+Quantity: 45
+Unit Price: $264.87

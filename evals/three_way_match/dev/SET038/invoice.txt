@@ -1,0 +1,8 @@
+INVOICE
+Invoice Number: INV-466038
+PO Number: PO-4038
+Invoice Date: 2027-02-05
+Vendor: Riverbend Packaging Inc.
+Item: Copy paper, case
+Quantity: 30
+Unit Price: $200.00

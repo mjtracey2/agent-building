@@ -1,0 +1,8 @@
+INVOICE
+Invoice Number: INV-966033
+PO Number: PO-4033
+Invoice Date: 2027-02-13
+Vendor: Lakeshore Electrical Limited
+Item: Hex bolts, pail
+Quantity: 100
+Unit Price: $323.40

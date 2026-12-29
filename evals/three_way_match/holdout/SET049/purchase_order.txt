@@ -1,0 +1,8 @@
+PURCHASE ORDER
+PO Number: PO-4049
+Date: 2027-01-16
+Vendor: Riverbend Packaging Inc.
+Item: Hex bolts, pail
+Quantity: 140
+Unit Price: $370.00
+Payment Terms: Net 30

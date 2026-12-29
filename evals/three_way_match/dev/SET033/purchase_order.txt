@@ -1,0 +1,8 @@
+PURCHASE ORDER
+PO Number: PO-4033
+Date: 2027-02-04
+Vendor: Lakeshore Electrical Limited
+Item: Hex bolts, pail
+Quantity: 100
+Unit Price: $330.00
+Payment Terms: Net 30

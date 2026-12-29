@@ -1,0 +1,8 @@
+INVOICE
+Invoice Number: INV-860031
+PO Number: PO-4031
+Invoice Date: 2027-01-20
+Vendor: Riverbend Packaging Inc.
+Item: Shipping cartons, bundle
+Quantity: 60
+Unit Price: $170.00

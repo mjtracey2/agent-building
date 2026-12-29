@@ -1,0 +1,8 @@
+INVOICE
+Invoice Number: INV-597017
+PO Number: PO-4017
+Invoice Date: 2027-01-23
+Vendor: Northgate Office Supply Ltd.
+Item: Toner cartridge
+Quantity: 45
+Unit Price: $160.00

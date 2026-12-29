@@ -1,0 +1,8 @@
+INVOICE
+Invoice Number: INV-614022
+PO Number: PO-4022
+Invoice Date: 2027-01-16
+Vendor: Northgate Office Supply Ltd.
+Item: Safety glasses, box
+Quantity: 120
+Unit Price: $40.00

@@ -1,0 +1,8 @@
+PURCHASE ORDER
+PO Number: PO-4022
+Date: 2027-01-07
+Vendor: Northgate Office Supply Ltd.
+Item: Safety glasses, box
+Quantity: 120
+Unit Price: $40.00
+Payment Terms: Net 30

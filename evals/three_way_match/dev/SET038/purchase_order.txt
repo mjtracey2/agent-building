@@ -1,0 +1,8 @@
+PURCHASE ORDER
+PO Number: PO-4038
+Date: 2027-01-27
+Vendor: Maple Crest Industrial Corp.
+Item: Copy paper, case
+Quantity: 30
+Unit Price: $200.00
+Payment Terms: Net 30

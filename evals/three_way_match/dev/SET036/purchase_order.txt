@@ -1,0 +1,8 @@
+PURCHASE ORDER
+PO Number: PO-4036
+Date: 2027-01-11
+Vendor: Bluewater Janitorial Ltd.
+Item: Shipping cartons, bundle
+Quantity: 195
+Unit Price: $10.00
+Payment Terms: Net 30

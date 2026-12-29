@@ -1,0 +1,8 @@
+PURCHASE ORDER
+PO Number: PO-4009
+Date: 2027-01-12
+Vendor: Ironwood Fasteners Inc.
+Item: Safety glasses, box
+Quantity: 85
+Unit Price: $350.00
+Payment Terms: Net 30

@@ -1,0 +1,8 @@
+INVOICE
+Invoice Number: INV-774010
+PO Number: PO-4010
+Invoice Date: 2027-01-19
+Vendor: Ironwood Fasteners Inc.
+Item: Shipping cartons, bundle
+Quantity: 150
+Unit Price: $130.00

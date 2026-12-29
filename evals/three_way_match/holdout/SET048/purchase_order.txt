@@ -1,0 +1,9 @@
+PURCHASE ORDER
+PO Number: PO-4048
+Date: 2027-01-24
+Vendor: Riverbend Packaging Inc.
+Iten: Toner cartridge
+Quantity: 155
+Unit Price: $230.00
+Payment Terms: Net 30
+Note: plese process at your earlist convienence

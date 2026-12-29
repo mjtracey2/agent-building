@@ -1,0 +1,1252 @@
+===== SET001 =====
+
+--- SET001/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4001
+Date: 2027-01-19
+Vendor: Pinehurst Safety Products Inc.
+Item: Shipping cartons, bundle
+Quantity: 95
+Unit Price: $40.00
+Payment Terms: Net 30
+
+--- SET001/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7001
+PO Number: PO-4001
+Date Received: 2027-01-26
+Vendor: Pinehurst Safety Products Inc.
+Item: Shipping cartons, bundle
+Quantity Received: 95
+Received By: Warehouse
+
+--- SET001/invoice.txt ---
+INVOICE
+Invoice Number: INV-187001
+PO Number: PO-4001
+Invoice Date: 2027-01-28
+Vendor: Pinehurst Safety Products Inc.
+Item: Shipping cartons, bundle
+Quantity: 95
+Unit Price: $43.20
+
+===== SET002 =====
+
+--- SET002/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4002
+Date: 2027-01-12
+Vendor: Ironwood Fasteners Inc.
+Item: Work gloves, box
+Quantity: 40
+Unit Price: $350.00
+Payment Terms: Net 30
+
+--- SET002/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7002
+PO Number: PO-4002
+Date Received: 2027-01-19
+Vendor: Ironwood Fasteners Inc.
+Item: Work gloves, box
+Quantity Received: 40
+Received By: Warehouse
+
+--- SET002/invoice.txt ---
+INVOICE
+Invoice Number: INV-775002
+PO Number: PO-4002
+Invoice Date: 2027-01-21
+Vendor: Ironwood Fasteners Inc.
+Item: Work gloves, box
+Quantity: 40
+Unit Price: $350.00
+
+===== SET003 =====
+
+--- SET003/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4003
+Date: 2027-01-20
+Vendor: Ironwood Fasteners Inc.
+Item: Toner cartridge
+Quantity: 195
+Unit Price: $110.00
+Payment Terms: Net 30
+
+--- SET003/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7003
+PO Number: PO-4003
+Date Received: 2027-01-27
+Vendor: Ironwood Fasteners Inc.
+Item: Toner cartridge
+Quantity Received: 195
+Received By: Warehouse
+
+--- SET003/invoice.txt ---
+INVOICE
+Invoice Number: INV-316003
+PO Number: PO-4003
+Invoice Date: 2027-01-29
+Vendor: Ironwood Fasteners Inc.
+Item: Toner cartridge
+Quantity: 195
+Unit Price: $110.00
+
+===== SET004 =====
+
+--- SET004/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4004
+Date: 2027-01-27
+Vendor: Lakeshore Electrical Limited
+Item: Safety glasses, box
+Quantity: 115
+Unit Price: $260.00
+Payment Terms: Net 30
+
+--- SET004/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7004
+PO Number: PO-4004
+Date Received: 2027-02-03
+Vendor: Lakeshore Electrical Limited
+Item: Safety glasses, box
+Quantity Received: 115
+Received By: Warehouse
+
+--- SET004/invoice.txt ---
+INVOICE
+Invoice Number: INV-629004
+PO Number: PO-4004
+Invoice Date: 2027-02-05
+Vendor: Lakeshore Electrical Limited
+Item: Safety glasses, box
+Quantity: 115
+Unit Price: $260.00
+
+===== SET005 =====
+
+--- SET005/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4005
+Date: 2027-01-18
+Vendor: Ironwood Fasteners Inc.
+Item: Shipping cartons, bundle
+Quantity: 55
+Unit Price: $160.00
+Payment Terms: Net 30
+
+--- SET005/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7005
+PO Number: PO-4005
+Date Received: 2027-01-25
+Vendor: Ironwood Fasteners Inc.
+Item: Shipping cartons, bundle
+Quantity Received: 55
+Received By: Warehouse
+
+--- SET005/invoice.txt ---
+INVOICE
+Invoice Number: INV-446005
+PO Number: PO-4005
+Invoice Date: 2027-01-27
+Vendor: Ironwood Fasteners Inc.
+Item: Shipping cartons, bundle
+Quantity: 55
+Unit Price: $160.00
+
+===== SET006 =====
+
+--- SET006/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4006
+Date: 2027-02-10
+Vendor: Northgate Office Supply Ltd.
+Item: LED panel light
+Quantity: 195
+Unit Price: $150.00
+Payment Terms: Net 30
+
+--- SET006/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7006
+PO Number: PO-4006
+Date Received: 2027-02-17
+Vendor: Northgate Office Supply Ltd.
+Item: LED panel light
+Quantity Received: 205
+Received By: Warehouse
+
+--- SET006/invoice.txt ---
+INVOICE
+Invoice Number: INV-107006
+PO Number: PO-4006
+Invoice Date: 2027-02-19
+Vendor: Northgate Office Supply Ltd.
+Item: LED panel light
+Quantity: 205
+Unit Price: $150.00
+
+===== SET007 =====
+
+--- SET007/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4007
+Date: 2027-01-08
+Vendor: Riverbend Packaging Inc.
+Item: Copy paper, case
+Quantity: 35
+Unit Price: $150.00
+Payment Terms: Net 30
+
+--- SET007/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7007
+PO Number: PO-4007
+Date Received: 2027-01-15
+Vendor: Riverbend Packaging Inc.
+Item: Copy paper, case
+Quantity Received: 35
+Received By: Warehouse
+
+--- SET007/invoice.txt ---
+INVOICE
+Invoice Number: INV-980007
+PO Number: PO-4007
+Invoice Date: 2027-01-17
+Vendor: Riverbend Packaging Inc.
+Item: Copy paper, case
+Quantity: 35
+Unit Price: $150.00
+
+===== SET008 =====
+
+--- SET008/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4008
+Date: 2027-01-19
+Vendor: Copperfield Tooling Corporation
+Item: Hex bolts, pail
+Quantity: 40
+Unit Price: $330.00
+Payment Terms: Net 30
+
+--- SET008/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7008
+PO Number: PO-4008
+Date Received: 2027-01-26
+Vendor: Copperfield Tooling Corporation
+Item: Hex bolts, pail
+Quantity Received: 40
+Received By: Warehouse
+
+--- SET008/invoice.txt ---
+INVOICE
+Invoice Number: INV-785008
+PO Number: PO-4008
+Invoice Date: 2027-01-28
+Vendor: Copperfield Tooling Corporation
+Item: Hex bolts, pail
+Quantity: 40
+Unit Price: $330.00
+
+===== SET009 =====
+
+--- SET009/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4009
+Date: 2027-01-12
+Vendor: Ironwood Fasteners Inc.
+Item: Safety glasses, box
+Quantity: 85
+Unit Price: $350.00
+Payment Terms: Net 30
+
+--- SET009/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7009
+PO Number: PO-4009
+Date Received: 2027-01-19
+Vendor: Ironwood Fasteners Inc.
+Item: Safety glasses, box
+Quantity Received: 85
+Received By: Warehouse
+
+--- SET009/invoice.txt ---
+INVOICE
+Invoice Number: INV-348009
+PO Number: PO-4009
+Invoice Date: 2027-01-21
+Vendor: Ironwood Fasteners Inc.
+Item: Safety glasses, box
+Quantity: 85
+Unit Price: $350.00
+
+===== SET010 =====
+
+--- SET010/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4010
+Date: 2027-01-10
+Vendor: Ironwood Fasteners Inc.
+Item: Shipping cartons, bundle
+Quantity: 150
+Unit Price: $130.00
+Payment Terms: Net 30
+
+--- SET010/invoice.txt ---
+INVOICE
+Invoice Number: INV-774010
+PO Number: PO-4010
+Invoice Date: 2027-01-19
+Vendor: Ironwood Fasteners Inc.
+Item: Shipping cartons, bundle
+Quantity: 150
+Unit Price: $130.00
+
+===== SET011 =====
+
+--- SET011/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4011
+Date: 2027-01-30
+Vendor: Bluewater Janitorial Ltd.
+Item: Safety glasses, box
+Quantity: 130
+Unit Price: $280.00
+Payment Terms: Net 30
+
+--- SET011/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7011
+PO Number: PO-4011
+Date Received: 2027-02-06
+Vendor: Bluewater Janitorial Ltd.
+Item: Safety glasses, box
+Quantity Received: 130
+Received By: Warehouse
+
+--- SET011/invoice.txt ---
+INVOICE
+Invoice Number: INV-984011
+PO Number: PO-4011
+Invoice Date: 2027-02-08
+Vendor: Bluewater Janitorial Ltd.
+Item: Safety glasses, box
+Quantity: 130
+Unit Price: $280.00
+
+===== SET012 =====
+
+--- SET012/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4012
+Date: 2027-01-29
+Vendor: Northgate Office Supply Ltd.
+Item: Floor cleaner, drum
+Quantity: 50
+Unit Price: $40.00
+Payment Terms: 
+
+--- SET012/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7012
+PO Number: PO-4012
+Date Received: 2027-02-05
+Vendor: Northgate Office Supply Ltd.
+Item: Floor cleaner, drum
+Quantity Received: 50
+Received By: 
+
+--- SET012/invoice.txt ---
+INVOICE
+Invoice Number: INV-919012
+PO Number: PO-4012
+Invoice Date: 2027-02-07
+Vendor: Northgate Office Supply Ltd.
+Item: Floor cleaner, drum
+Quantity: 50
+Unit Price: $40.00
+
+===== SET013 =====
+
+--- SET013/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4013
+Date: 2027-02-07
+Vendor: Northgate Office Supply Ltd.
+Item: Safety glasses, box
+Quantity: 80
+Unit Price: $130.00
+Payment Terms: Net 30
+
+--- SET013/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7013
+PO Number: PO-4013
+Date Received: 2027-02-14
+Vendor: Northgate Office Supply Ltd.
+Item: Safety glasses, box
+Quantity Received: 80
+Received By: Warehouse
+
+--- SET013/invoice.txt ---
+INVOICE
+Invoice Number: INV-243013
+PO Number: PO-4013
+Invoice Date: 2027-02-16
+Vendor: Northgate Office Supply Limited
+Item: Safety glasses, box
+Quantity: 80
+Unit Price: $130.00
+
+===== SET014 =====
+
+--- SET014/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4014
+Date: 2027-02-02
+Vendor: Bluewater Janitorial Ltd.
+Item: LED panel light
+Quantity: 75
+Unit Price: $180.00
+Payment Terms: Net 30
+
+--- SET014/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7014
+PO Number: PO-4014
+Date Received: 2027-02-09
+Vendor: Bluewater Janitorial Ltd.
+Item: LED panel light
+Quantity Received: 75
+Received By: Warehouse
+
+--- SET014/invoice.txt ---
+INVOICE
+Invoice Number: INV-995014
+PO Number: PO-4014
+Invoice Date: 2027-02-11
+Vendor: Bluewater Janitorial Ltd.
+Item: LED panel light
+Quantity: 75
+Unit Price: $180.00
+
+===== SET015 =====
+
+--- SET015/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4004
+Date: 2027-01-27
+Vendor: Lakeshore Electrical Limited
+Item: Safety glasses, box
+Quantity: 115
+Unit Price: $260.00
+Payment Terms: Net 30
+
+--- SET015/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7004
+PO Number: PO-4004
+Date Received: 2027-02-03
+Vendor: Lakeshore Electrical Limited
+Item: Safety glasses, box
+Quantity Received: 115
+Received By: Warehouse
+
+--- SET015/invoice.txt ---
+INVOICE
+Invoice Number: INV-629004
+PO Number: PO-4004
+Invoice Date: 2027-02-05
+Vendor: Lakeshore Electrical Limited
+Item: Safety glasses, box
+Quantity: 115
+Unit Price: $260.00
+
+===== SET016 =====
+
+--- SET016/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4016
+Date: 2027-01-10
+Vendor: Riverbend Packaging Inc.
+Item: Copy paper, case
+Quantity: 160
+Unit Price: $360.00
+Payment Terms: Net 30
+
+--- SET016/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7016
+PO Number: PO-4016
+Date Received: 2027-01-17
+Vendor: Riverbend Packaging Inc.
+Item: Copy paper, case
+Quantity Received: 160
+Received By: Warehouse
+
+--- SET016/invoice.txt ---
+INVOICE
+Invoice Number: INV-767016
+PO Number: PO-4016
+Invoice Date: 2027-01-19
+Vendor: Riverbend Packaging Inc.
+Item: Copy paper, case
+Quantity: 160
+Unit Price: $360.00
+
+===== SET017 =====
+
+--- SET017/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4017
+Date: 2027-01-14
+Vendor: Northgate Office Supply Ltd.
+Item: Toner cartridge
+Quantity: 45
+Unit Price: $160.00
+Payment Terms: Net 30
+
+--- SET017/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7017
+PO Number: PO-4017
+Date Received: 2027-01-21
+Vendor: Northgate Office Supply Ltd.
+Item: Toner cartridge
+Quantity Received: 45
+Received By: Warehouse
+
+--- SET017/invoice.txt ---
+INVOICE
+Invoice Number: INV-597017
+PO Number: PO-4017
+Invoice Date: 2027-01-23
+Vendor: Northgate Office Supply Ltd.
+Item: Toner cartridge
+Quantity: 45
+Unit Price: $160.00
+
+===== SET018 =====
+
+--- SET018/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4018
+Date: 2027-01-07
+Vendor: Ironwood Fasteners Inc.
+Item: Work gloves, box
+Quantity: 85
+Unit Price: $260.00
+Payment Terms: Net 30
+
+--- SET018/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7018
+PO Number: PO-4018
+Date Received: 2027-01-14
+Vendor: Ironwood Fasteners Inc.
+Item: Work gloves, box
+Quantity Received: 85
+Received By: Warehouse
+
+--- SET018/invoice.txt ---
+INVOICE
+Invoice Number: INV-488018
+PO Number: PO-4018
+Invoice Date: 2027-01-16
+Vendor: Ironwood Fasteners Inc.
+Item: Work gloves, box
+Quantity: 85
+Unit Price: $260.00
+
+===== SET019 =====
+
+--- SET019/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4002
+Date: 2027-01-12
+Vendor: Ironwood Fasteners Inc.
+Item: Work gloves, box
+Quantity: 40
+Unit Price: $350.00
+Payment Terms: Net 30
+
+--- SET019/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7002
+PO Number: PO-4002
+Date Received: 2027-01-19
+Vendor: Ironwood Fasteners Inc.
+Item: Work gloves, box
+Quantity Received: 40
+Received By: Warehouse
+
+--- SET019/invoice.txt ---
+INVOICE
+Invoice Number: INV-775002
+PO Number: PO-4002
+Invoice Date: 2027-01-21
+Vendor: Ironwood Fasteners Inc.
+Item: Work gloves, box
+Quantity: 40
+Unit Price: $350.00
+
+===== SET020 =====
+
+--- SET020/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4020
+Date: 2027-02-02
+Vendor: Northgate Office Supply Ltd.
+Item: Hex bolts, pail
+Quantity: 140
+Unit Price: $170.00
+Payment Terms: Net 30
+
+--- SET020/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7020
+PO Number: PO-4020
+Date Received: 2027-02-09
+Vendor: Northgate Office Supply Ltd.
+Item: Hex bolts, pail
+Quantity Received: 140
+Received By: Warehouse
+
+--- SET020/invoice.txt ---
+INVOICE
+Invoice Number: INV-533020
+PO Number: PO-4020
+Invoice Date: 2027-02-11
+Vendor: Northgate Office Supply Ltd.
+Item: Hex bolts, pail
+Quantity: 140
+Unit Price: $170.00
+
+===== SET021 =====
+
+--- SET021/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4021
+Date: 2027-01-22
+Vendor: Ironwood Fasteners Inc.
+Item: LED panel light
+Quantity: 65
+Unit Price: $130.00
+Payment Terms: Net 30
+
+--- SET021/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7021
+PO Number: PO-4021
+Date Received: 2027-01-29
+Vendor: Ironwood Fasteners Inc.
+Item: LED panel light
+Quantity Received: 65
+Received By: Warehouse
+
+--- SET021/invoice.txt ---
+INVOICE
+Invoice Number: INV-159021
+PO Number: PO-4021
+Invoice Date: 2027-01-31
+Vendor: Ironwood Fasteners Inc.
+Item: LED panel light
+Quantity: 65
+Unit Price: $130.00
+
+===== SET022 =====
+
+--- SET022/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4022
+Date: 2027-01-07
+Vendor: Northgate Office Supply Ltd.
+Item: Safety glasses, box
+Quantity: 120
+Unit Price: $40.00
+Payment Terms: Net 30
+
+--- SET022/invoice.txt ---
+INVOICE
+Invoice Number: INV-614022
+PO Number: PO-4022
+Invoice Date: 2027-01-16
+Vendor: Northgate Office Supply Ltd.
+Item: Safety glasses, box
+Quantity: 120
+Unit Price: $40.00
+
+===== SET023 =====
+
+--- SET023/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4023
+Date: 2027-01-09
+Vendor: Maple Crest Industrial Corp.
+Item: Work gloves, box
+Quantity: 35
+Unit Price: $330.00
+Payment Terms: Net 30
+
+--- SET023/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7023
+PO Number: PO-4023
+Date Received: 2027-01-16
+Vendor: Maple Crest Industrial Corp.
+Item: Work gloves, box
+Quantity Received: 35
+Received By: Warehouse
+
+--- SET023/invoice.txt ---
+INVOICE
+Invoice Number: INV-170023
+PO Number: PO-4023
+Invoice Date: 2027-01-18
+Vendor: Maple Crest Industrial Corp.
+Item: Work gloves, box
+Quantity: 35
+Unit Price: $330.00
+
+===== SET024 =====
+
+--- SET024/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4024
+Date: 2027-02-09
+Vendor: Maple Crest Industrial Corp.
+Item: LED panel light
+Quantity: 145
+Unit Price: $80.00
+Payment Terms: Net 30
+
+--- SET024/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7024
+PO Number: PO-4024
+Date Received: 2027-02-16
+Vendor: Maple Crest Industrial Corp.
+Item: LED panel light
+Quantity Received: 145
+Received By: Warehouse
+
+--- SET024/invoice.txt ---
+INVOICE
+Invoice Number: INV-692024
+PO Number: PO-4024
+Invoice Date: 2027-02-18
+Vendor: Maple Crest Industrial Corporation
+Item: LED panel light
+Quantity: 145
+Unit Price: $80.00
+
+===== SET025 =====
+
+--- SET025/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4025
+Date: 2027-02-10
+Vendor: Northgate Office Supply Ltd.
+Item: Floor cleaner, drum
+Quantity: 45
+Unit Price: $270.00
+Payment Terms: Net 30
+
+--- SET025/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7025
+PO Number: PO-4025
+Date Received: 2027-02-17
+Vendor: Northgate Office Supply Ltd.
+Item: Floor cleaner, drum
+Quantity Received: 45
+Received By: Warehouse
+
+--- SET025/invoice.txt ---
+INVOICE
+Invoice Number: INV-367025
+PO Number: PO-4025
+Invoice Date: 2027-02-19
+Vendor: Northgate Office Supply Ltd.
+Item: Floor cleaner, drum
+Quantity: 45
+Unit Price: $264.87
+
+===== SET026 =====
+
+--- SET026/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4026
+Date: 2027-01-20
+Vendor: Lakeshore Electrical Limited
+Item: Toner cartridge
+Quantity: 120
+Unit Price: $160.00
+Payment Terms: Net 30
+
+--- SET026/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7026
+PO Number: PO-4026
+Date Received: 2027-01-27
+Vendor: Lakeshore Electrical Limited
+Item: Toner cartridge
+Quantity Received: 120
+Received By: Warehouse
+
+--- SET026/invoice.txt ---
+INVOICE
+Invoice Number: INV-234026
+PO Number: PO-4026
+Invoice Date: 2027-01-29
+Vendor: Lakeshore Electrical Limited
+Item: Toner cartridge
+Quantity: 120
+Unit Price: $160.00
+
+===== SET027 =====
+
+--- SET027/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4027
+Date: 2027-01-08
+Vendor: Pinehurst Safety Products Inc.
+Item: Copy paper, case
+Quantity: 165
+Unit Price: $210.00
+Payment Terms: 
+
+--- SET027/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7027
+PO Number: PO-4027
+Date Received: 2027-01-15
+Vendor: Pinehurst Safety Products Inc.
+Item: Copy paper, case
+Quantity Received: 165
+Received By: 
+
+--- SET027/invoice.txt ---
+INVOICE
+Invoice Number: INV-569027
+PO Number: PO-4027
+Invoice Date: 2027-01-17
+Vendor: Pinehurst Safety Products Inc.
+Item: Copy paper, case
+Quantity: 165
+Unit Price: $210.00
+
+===== SET028 =====
+
+--- SET028/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4028
+Date: 2027-01-17
+Vendor: Riverbend Packaging Inc.
+Item: Hex bolts, pail
+Quantity: 40
+Unit Price: $350.00
+Payment Terms: Net 30
+
+--- SET028/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7028
+PO Number: PO-4028
+Date Received: 2027-01-24
+Vendor: Riverbend Packaging Inc.
+Item: Hex bolts, pail
+Quantity Received: 40
+Received By: Warehouse
+
+--- SET028/invoice.txt ---
+INVOICE
+Invoice Number: INV-235028
+PO Number: PO-4028
+Invoice Date: 2027-01-26
+Vendor: Riverbend Packaging Inc.
+Item: Hex bolts, pail
+Quantity: 40
+Unit Price: $334.25
+
+===== SET029 =====
+
+--- SET029/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4029
+Date: 2027-01-27
+Vendor: Copperfield Tooling Corporation
+Item: Hex bolts, pail
+Quantity: 40
+Unit Price: $160.00
+Payment Terms: Net 30
+
+--- SET029/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7029
+PO Number: PO-4029
+Date Received: 2027-02-03
+Vendor: Lakeshore Electrical Limited
+Item: Hex bolts, pail
+Quantity Received: 40
+Received By: Warehouse
+
+--- SET029/invoice.txt ---
+INVOICE
+Invoice Number: INV-261029
+PO Number: PO-4029
+Invoice Date: 2027-02-05
+Vendor: Copperfield Tooling Corporation
+Item: Hex bolts, pail
+Quantity: 40
+Unit Price: $160.00
+
+===== SET030 =====
+
+--- SET030/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4030
+Date: 2027-02-08
+Vendor: Pinehurst Safety Products Inc.
+Item: Hex bolts, pail
+Quantity: 185
+Unit Price: $10.00
+Payment Terms: Net 30
+
+--- SET030/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7030
+PO Number: PO-4030
+Date Received: 2027-02-15
+Vendor: Pinehurst Safety Products Inc.
+Item: Hex bolts, pail
+Quantity Received: 185
+Received By: Warehouse
+
+--- SET030/invoice.txt ---
+INVOICE
+Invoice Number: INV-779030
+PO Number: PO-4030
+Invoice Date: 2027-02-17
+Vendor: Pinehurst Safety Products Inc.
+Item: Hex bolts, pail
+Quantity: 185
+Unit Price: $10.20
+
+===== SET031 =====
+
+--- SET031/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4031
+Date: 2027-01-11
+Vendor: Riverbend Packaging Inc.
+Item: Shipping cartons, bundle
+Quantity: 60
+Unit Price: $170.00
+Payment Terms: Net 30
+
+--- SET031/invoice.txt ---
+INVOICE
+Invoice Number: INV-860031
+PO Number: PO-4031
+Invoice Date: 2027-01-20
+Vendor: Riverbend Packaging Inc.
+Item: Shipping cartons, bundle
+Quantity: 60
+Unit Price: $170.00
+
+===== SET032 =====
+
+--- SET032/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4032
+Date: 2027-02-11
+Vendor: Maple Crest Industrial Corp.
+Item: LED panel light
+Quantity: 105
+Unit Price: $190.00
+Payment Terms: Net 30
+
+--- SET032/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7032
+PO Number: PO-4032
+Date Received: 2027-02-18
+Vendor: Maple Crest Industrial Corp.
+Item: LED panel light
+Quantity Received: 105
+Received By: Warehouse
+
+--- SET032/invoice.txt ---
+INVOICE
+Invoice Number: INV-834032
+PO Number: PO-4032
+Invoice Date: 2027-02-20
+Vendor: Maple Crest Industrial Corp.
+Item: LED panel light
+Quantity: 98
+Unit Price: $190.00
+
+===== SET033 =====
+
+--- SET033/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4033
+Date: 2027-02-04
+Vendor: Lakeshore Electrical Limited
+Item: Hex bolts, pail
+Quantity: 100
+Unit Price: $330.00
+Payment Terms: Net 30
+
+--- SET033/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7033
+PO Number: PO-4033
+Date Received: 2027-02-11
+Vendor: Lakeshore Electrical Limited
+Item: Hex bolts, pail
+Quantity Received: 100
+Received By: Warehouse
+
+--- SET033/invoice.txt ---
+INVOICE
+Invoice Number: INV-966033
+PO Number: PO-4033
+Invoice Date: 2027-02-13
+Vendor: Lakeshore Electrical Limited
+Item: Hex bolts, pail
+Quantity: 100
+Unit Price: $323.40
+
+===== SET034 =====
+
+--- SET034/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4034
+Date: 2027-01-21
+Vendor: Northgate Office Supply Ltd.
+Item: Copy paper, case
+Quantity: 45
+Unit Price: $280.00
+Payment Terms: Net 30
+
+--- SET034/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7034
+PO Number: PO-4034
+Date Received: 2027-01-28
+Vendor: Northgate Office Supply Ltd.
+Item: Copy paper, case
+Quantity Received: 45
+Received By: Warehouse
+
+--- SET034/invoice.txt ---
+INVOICE
+Invoice Number: INV-103034
+PO Number: PO-4034
+Invoice Date: 2027-01-30
+Vendor: Northgate Office Supply Ltd.
+Item: Copy paper, case
+Quantity: 45
+Unit Price: $280.00
+
+===== SET035 =====
+
+--- SET035/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4035
+Date: 2027-01-14
+Vendor: Copperfield Tooling Corporation
+Item: Safety glasses, box
+Quantity: 60
+Unit Price: $170.00
+Payment Terms: Net 30
+
+--- SET035/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7035
+PO Number: PO-4035
+Date Received: 2027-01-21
+Vendor: Copperfield Tooling Corporation
+Item: Safety glasses, box
+Quantity Received: 60
+Received By: Warehouse
+
+--- SET035/invoice.txt ---
+INVOICE
+Invoice Number: INV-664035
+PO Number: PO-4035
+Invoice Date: 2027-01-23
+Vendor: Copperfield Tooling Corporation
+Item: Safety glasses, box
+Quantity: 60
+Unit Price: $170.00
+
+===== SET036 =====
+
+--- SET036/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4036
+Date: 2027-01-11
+Vendor: Bluewater Janitorial Ltd.
+Item: Shipping cartons, bundle
+Quantity: 195
+Unit Price: $10.00
+Payment Terms: Net 30
+
+--- SET036/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7036
+PO Number: PO-4036
+Date Received: 2027-01-18
+Vendor: Bluewater Janitorial Ltd.
+Item: Shipping cartons, bundle
+Quantity Received: 191
+Received By: Warehouse
+
+--- SET036/invoice.txt ---
+INVOICE
+Invoice Number: INV-807036
+PO Number: PO-4036
+Invoice Date: 2027-01-20
+Vendor: Bluewater Janitorial Ltd.
+Item: Shipping cartons, bundle
+Quantity: 195
+Unit Price: $10.00
+
+===== SET037 =====
+
+--- SET037/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4037
+Date: 2027-02-08
+Vendor: Northgate Office Supply Ltd.
+Iten: Work gloves, box
+Quantity: 135
+Unit Price: $380.00
+Payment Terms: Net 30
+Note: plese process at your earlist convienence
+
+--- SET037/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7037
+PO Number: PO-4037
+Date Received: 2027-02-15
+Vendor: Northgate Office Supply Ltd.
+Iten: Work gloves, box
+Quantity Received: 135
+Received By: Warehouse
+Note: plese process at your earlist convienence
+
+--- SET037/invoice.txt ---
+INVOICE
+Invoice Number: INV-540037
+PO Number: PO-4037
+Invoice Date: 2027-02-17
+Vendor: Northgate Office Supply Ltd.
+Iten: Work gloves, box
+Quantity: 135
+Unit Price: $380.00
+Note: plese process at your earlist convienence
+
+===== SET038 =====
+
+--- SET038/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4038
+Date: 2027-01-27
+Vendor: Maple Crest Industrial Corp.
+Item: Copy paper, case
+Quantity: 30
+Unit Price: $200.00
+Payment Terms: Net 30
+
+--- SET038/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7038
+PO Number: PO-4038
+Date Received: 2027-02-03
+Vendor: Maple Crest Industrial Corp.
+Item: Copy paper, case
+Quantity Received: 30
+Received By: Warehouse
+
+--- SET038/invoice.txt ---
+INVOICE
+Invoice Number: INV-466038
+PO Number: PO-4038
+Invoice Date: 2027-02-05
+Vendor: Riverbend Packaging Inc.
+Item: Copy paper, case
+Quantity: 30
+Unit Price: $200.00
+
+===== SET039 =====
+
+--- SET039/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4039
+Date: 2027-02-08
+Vendor: Lakeshore Electrical Limited
+Item: Toner cartridge
+Quantity: 50
+Unit Price: $230.00
+Payment Terms: Net 30
+
+--- SET039/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7039
+PO Number: PO-4039
+Date Received: 2027-02-15
+Vendor: Lakeshore Electrical Limited
+Item: Toner cartridge
+Quantity Received: 50
+Received By: Warehouse
+
+--- SET039/invoice.txt ---
+INVOICE
+Invoice Number: INV-735039
+PO Number: PO-4039
+Invoice Date: 2027-02-17
+Vendor: Lakeshore Electrical Limited
+Item: Toner cartridge
+Quantity: 50
+Unit Price: $230.00
+
+===== SET040 =====
+
+--- SET040/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4040
+Date: 2027-01-15
+Vendor: Maple Crest Industrial Corp.
+Item: Toner cartridge
+Quantity: 95
+Unit Price: $110.00
+Payment Terms: Net 30
+
+--- SET040/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7040
+PO Number: PO-4040
+Date Received: 2027-01-22
+Vendor: Maple Crest Industrial Corp.
+Item: Toner cartridge
+Quantity Received: 95
+Received By: Warehouse
+
+--- SET040/invoice.txt ---
+INVOICE
+Invoice Number: INV-125040
+PO Number: PO-4040
+Invoice Date: 2027-01-24
+Vendor: Maple Crest Industrial Corp.
+Item: Toner cartridge
+Quantity: 95
+Unit Price: $110.00

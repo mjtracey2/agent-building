@@ -1,0 +1,8 @@
+INVOICE
+Invoice Number: INV-139047
+PO Number: PO-4047
+Invoice Date: 2027-02-19
+Vendor: Riverbend Packaging Inc.
+Item: Hex bolts, pail
+Quantity: 100
+Unit Price: $122.28

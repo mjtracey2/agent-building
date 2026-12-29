@@ -1,0 +1,9 @@
+INVOICE
+Invoice Number: INV-540037
+PO Number: PO-4037
+Invoice Date: 2027-02-17
+Vendor: Northgate Office Supply Ltd.
+Iten: Work gloves, box
+Quantity: 135
+Unit Price: $380.00
+Note: plese process at your earlist convienence

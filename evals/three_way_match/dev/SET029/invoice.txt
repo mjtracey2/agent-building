@@ -1,0 +1,8 @@
+INVOICE
+Invoice Number: INV-261029
+PO Number: PO-4029
+Invoice Date: 2027-02-05
+Vendor: Copperfield Tooling Corporation
+Item: Hex bolts, pail
+Quantity: 40
+Unit Price: $160.00

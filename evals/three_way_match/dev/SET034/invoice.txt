@@ -1,0 +1,8 @@
+INVOICE
+Invoice Number: INV-103034
+PO Number: PO-4034
+Invoice Date: 2027-01-30
+Vendor: Northgate Office Supply Ltd.
+Item: Copy paper, case
+Quantity: 45
+Unit Price: $280.00

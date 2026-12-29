@@ -1,0 +1,8 @@
+PURCHASE ORDER
+PO Number: PO-4017
+Date: 2027-01-14
+Vendor: Northgate Office Supply Ltd.
+Item: Toner cartridge
+Quantity: 45
+Unit Price: $160.00
+Payment Terms: Net 30

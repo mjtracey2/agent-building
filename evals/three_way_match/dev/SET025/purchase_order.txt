@@ -1,0 +1,8 @@
+PURCHASE ORDER
+PO Number: PO-4025
+Date: 2027-02-10
+Vendor: Northgate Office Supply Ltd.
+Item: Floor cleaner, drum
+Quantity: 45
+Unit Price: $270.00
+Payment Terms: Net 30

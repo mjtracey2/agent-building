@@ -1,0 +1,8 @@
+INVOICE
+Invoice Number: INV-664035
+PO Number: PO-4035
+Invoice Date: 2027-01-23
+Vendor: Copperfield Tooling Corporation
+Item: Safety glasses, box
+Quantity: 60
+Unit Price: $170.00

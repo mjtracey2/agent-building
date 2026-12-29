@@ -1,0 +1,8 @@
+PURCHASE ORDER
+PO Number: PO-4039
+Date: 2027-02-08
+Vendor: Lakeshore Electrical Limited
+Item: Toner cartridge
+Quantity: 50
+Unit Price: $230.00
+Payment Terms: Net 30

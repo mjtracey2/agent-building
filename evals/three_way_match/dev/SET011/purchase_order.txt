@@ -1,0 +1,8 @@
+PURCHASE ORDER
+PO Number: PO-4011
+Date: 2027-01-30
+Vendor: Bluewater Janitorial Ltd.
+Item: Safety glasses, box
+Quantity: 130
+Unit Price: $280.00
+Payment Terms: Net 30

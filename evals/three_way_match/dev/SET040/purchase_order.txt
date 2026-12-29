@@ -1,0 +1,8 @@
+PURCHASE ORDER
+PO Number: PO-4040
+Date: 2027-01-15
+Vendor: Maple Crest Industrial Corp.
+Item: Toner cartridge
+Quantity: 95
+Unit Price: $110.00
+Payment Terms: Net 30

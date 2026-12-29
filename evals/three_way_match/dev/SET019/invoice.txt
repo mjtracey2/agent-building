@@ -1,0 +1,8 @@
+INVOICE
+Invoice Number: INV-775002
+PO Number: PO-4002
+Invoice Date: 2027-01-21
+Vendor: Ironwood Fasteners Inc.
+Item: Work gloves, box
+Quantity: 40
+Unit Price: $350.00

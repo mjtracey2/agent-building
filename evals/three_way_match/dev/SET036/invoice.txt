@@ -1,0 +1,8 @@
+INVOICE
+Invoice Number: INV-807036
+PO Number: PO-4036
+Invoice Date: 2027-01-20
+Vendor: Bluewater Janitorial Ltd.
+Item: Shipping cartons, bundle
+Quantity: 195
+Unit Price: $10.00

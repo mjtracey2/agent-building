@@ -1,0 +1,8 @@
+INVOICE
+Invoice Number: INV-107006
+PO Number: PO-4006
+Invoice Date: 2027-02-19
+Vendor: Northgate Office Supply Ltd.
+Item: LED panel light
+Quantity: 205
+Unit Price: $150.00

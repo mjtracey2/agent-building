@@ -1,0 +1,8 @@
+INVOICE
+Invoice Number: INV-692024
+PO Number: PO-4024
+Invoice Date: 2027-02-18
+Vendor: Maple Crest Industrial Corporation
+Item: LED panel light
+Quantity: 145
+Unit Price: $80.00

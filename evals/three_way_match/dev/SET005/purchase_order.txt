@@ -1,0 +1,8 @@
+PURCHASE ORDER
+PO Number: PO-4005
+Date: 2027-01-18
+Vendor: Ironwood Fasteners Inc.
+Item: Shipping cartons, bundle
+Quantity: 55
+Unit Price: $160.00
+Payment Terms: Net 30

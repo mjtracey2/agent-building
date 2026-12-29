@@ -1,0 +1,9 @@
+PURCHASE ORDER
+PO Number: PO-4041
+Date: 2027-01-19
+Vendor: Maple Crest Industrial Corp.
+Iten: Hex bolts, pail
+Quantity: 125
+Unit Price: $270.00
+Payment Terms: Net 30
+Note: plese process at your earlist convienence

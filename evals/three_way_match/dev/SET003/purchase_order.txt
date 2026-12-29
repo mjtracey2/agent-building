@@ -1,0 +1,8 @@
+PURCHASE ORDER
+PO Number: PO-4003
+Date: 2027-01-20
+Vendor: Ironwood Fasteners Inc.
+Item: Toner cartridge
+Quantity: 195
+Unit Price: $110.00
+Payment Terms: Net 30

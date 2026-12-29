@@ -1,0 +1,8 @@
+PURCHASE ORDER
+PO Number: PO-4027
+Date: 2027-01-08
+Vendor: Pinehurst Safety Products Inc.
+Item: Copy paper, case
+Quantity: 165
+Unit Price: $210.00
+Payment Terms: 

@@ -1,0 +1,9 @@
+PURCHASE ORDER
+PO Number: PO-4037
+Date: 2027-02-08
+Vendor: Northgate Office Supply Ltd.
+Iten: Work gloves, box
+Quantity: 135
+Unit Price: $380.00
+Payment Terms: Net 30
+Note: plese process at your earlist convienence

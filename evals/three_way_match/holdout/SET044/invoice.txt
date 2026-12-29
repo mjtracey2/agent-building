@@ -1,0 +1,8 @@
+INVOICE
+Invoice Number: INV-891044
+PO Number: PO-4044
+Invoice Date: 2027-01-30
+Vendor: Lakeshore Electrical Limited
+Item: Shipping cartons, bundle
+Quantity: 145
+Unit Price: $220.00

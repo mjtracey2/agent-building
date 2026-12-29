@@ -1,0 +1,8 @@
+INVOICE
+Invoice Number: INV-629004
+PO Number: PO-4004
+Invoice Date: 2027-02-05
+Vendor: Lakeshore Electrical Limited
+Item: Safety glasses, box
+Quantity: 115
+Unit Price: $260.00

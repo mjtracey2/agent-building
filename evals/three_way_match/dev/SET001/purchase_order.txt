@@ -1,0 +1,8 @@
+PURCHASE ORDER
+PO Number: PO-4001
+Date: 2027-01-19
+Vendor: Pinehurst Safety Products Inc.
+Item: Shipping cartons, bundle
+Quantity: 95
+Unit Price: $40.00
+Payment Terms: Net 30

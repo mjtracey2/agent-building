@@ -1,0 +1,8 @@
+INVOICE
+Invoice Number: INV-304042
+PO Number: PO-4042
+Invoice Date: 2027-02-12
+Vendor: Riverbend Packaging Inc.
+Item: LED panel light
+Quantity: 140
+Unit Price: $30.00

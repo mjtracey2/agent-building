@@ -1,0 +1,325 @@
+===== SET041 =====
+
+--- SET041/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4041
+Date: 2027-01-19
+Vendor: Maple Crest Industrial Corp.
+Iten: Hex bolts, pail
+Quantity: 125
+Unit Price: $270.00
+Payment Terms: Net 30
+Note: plese process at your earlist convienence
+
+--- SET041/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7041
+PO Number: PO-4041
+Date Received: 2027-01-26
+Vendor: Maple Crest Industrial Corp.
+Iten: Hex bolts, pail
+Quantity Received: 125
+Received By: Warehouse
+Note: plese process at your earlist convienence
+
+--- SET041/invoice.txt ---
+INVOICE
+Invoice Number: INV-263041
+PO Number: PO-4041
+Invoice Date: 2027-01-28
+Vendor: Maple Crest Industrial Corp.
+Iten: Hex bolts, pail
+Quantity: 125
+Unit Price: $270.00
+Note: plese process at your earlist convienence
+
+===== SET042 =====
+
+--- SET042/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4042
+Date: 2027-02-03
+Vendor: Riverbend Packaging Inc.
+Item: LED panel light
+Quantity: 140
+Unit Price: $30.00
+Payment Terms: Net 30
+
+--- SET042/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7042
+PO Number: PO-4042
+Date Received: 2027-02-10
+Vendor: Riverbend Packaging Inc.
+Item: LED panel light
+Quantity Received: 140
+Received By: Warehouse
+
+--- SET042/invoice.txt ---
+INVOICE
+Invoice Number: INV-304042
+PO Number: PO-4042
+Invoice Date: 2027-02-12
+Vendor: Riverbend Packaging Inc.
+Item: LED panel light
+Quantity: 140
+Unit Price: $30.00
+
+===== SET043 =====
+
+--- SET043/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4043
+Date: 2027-01-18
+Vendor: Ironwood Fasteners Inc.
+Item: LED panel light
+Quantity: 130
+Unit Price: $200.00
+Payment Terms: Net 30
+
+--- SET043/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7043
+PO Number: PO-4043
+Date Received: 2027-01-25
+Vendor: Ironwood Fasteners Inc.
+Item: LED panel light
+Quantity Received: 130
+Received By: Warehouse
+
+--- SET043/invoice.txt ---
+INVOICE
+Invoice Number: INV-124043
+PO Number: PO-4043
+Invoice Date: 2027-01-27
+Vendor: Ironwood Fasteners Inc.
+Item: LED panel light
+Quantity: 130
+Unit Price: $200.00
+
+===== SET044 =====
+
+--- SET044/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4044
+Date: 2027-01-21
+Vendor: Lakeshore Electrical Limited
+Item: Shipping cartons, bundle
+Quantity: 145
+Unit Price: $220.00
+Payment Terms: Net 30
+
+--- SET044/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7044
+PO Number: PO-4044
+Date Received: 2027-01-28
+Vendor: Lakeshore Electrical Limited
+Item: Shipping cartons, bundle
+Quantity Received: 145
+Received By: Warehouse
+
+--- SET044/invoice.txt ---
+INVOICE
+Invoice Number: INV-891044
+PO Number: PO-4044
+Invoice Date: 2027-01-30
+Vendor: Lakeshore Electrical Limited
+Item: Shipping cartons, bundle
+Quantity: 145
+Unit Price: $220.00
+
+===== SET045 =====
+
+--- SET045/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4042
+Date: 2027-02-03
+Vendor: Riverbend Packaging Inc.
+Item: LED panel light
+Quantity: 140
+Unit Price: $30.00
+Payment Terms: Net 30
+
+--- SET045/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7042
+PO Number: PO-4042
+Date Received: 2027-02-10
+Vendor: Riverbend Packaging Inc.
+Item: LED panel light
+Quantity Received: 140
+Received By: Warehouse
+
+--- SET045/invoice.txt ---
+INVOICE
+Invoice Number: INV-304042
+PO Number: PO-4042
+Invoice Date: 2027-02-12
+Vendor: Riverbend Packaging Inc.
+Item: LED panel light
+Quantity: 140
+Unit Price: $30.00
+
+===== SET046 =====
+
+--- SET046/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4046
+Date: 2027-01-29
+Vendor: Pinehurst Safety Products Inc.
+Item: Floor cleaner, drum
+Quantity: 130
+Unit Price: $330.00
+Payment Terms: Net 30
+
+--- SET046/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7046
+PO Number: PO-4046
+Date Received: 2027-02-05
+Vendor: Pinehurst Safety Products Inc.
+Item: Floor cleaner, drum
+Quantity Received: 130
+Received By: Warehouse
+
+--- SET046/invoice.txt ---
+INVOICE
+Invoice Number: INV-128046
+PO Number: PO-4046
+Invoice Date: 2027-02-07
+Vendor: Pinehurst Safety Products Inc.
+Item: Floor cleaner, drum
+Quantity: 130
+Unit Price: $330.00
+
+===== SET047 =====
+
+--- SET047/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4047
+Date: 2027-02-10
+Vendor: Riverbend Packaging Inc.
+Item: Hex bolts, pail
+Quantity: 100
+Unit Price: $120.00
+Payment Terms: Net 30
+
+--- SET047/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7047
+PO Number: PO-4047
+Date Received: 2027-02-17
+Vendor: Riverbend Packaging Inc.
+Item: Hex bolts, pail
+Quantity Received: 100
+Received By: Warehouse
+
+--- SET047/invoice.txt ---
+INVOICE
+Invoice Number: INV-139047
+PO Number: PO-4047
+Invoice Date: 2027-02-19
+Vendor: Riverbend Packaging Inc.
+Item: Hex bolts, pail
+Quantity: 100
+Unit Price: $122.28
+
+===== SET048 =====
+
+--- SET048/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4048
+Date: 2027-01-24
+Vendor: Riverbend Packaging Inc.
+Iten: Toner cartridge
+Quantity: 155
+Unit Price: $230.00
+Payment Terms: Net 30
+Note: plese process at your earlist convienence
+
+--- SET048/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7048
+PO Number: PO-4048
+Date Received: 2027-01-31
+Vendor: Riverbend Packaging Inc.
+Iten: Toner cartridge
+Quantity Received: 155
+Received By: Warehouse
+Note: plese process at your earlist convienence
+
+--- SET048/invoice.txt ---
+INVOICE
+Invoice Number: INV-720048
+PO Number: PO-4048
+Invoice Date: 2027-02-02
+Vendor: Riverbend Packaging Inc.
+Iten: Toner cartridge
+Quantity: 155
+Unit Price: $234.83
+Note: plese process at your earlist convienence
+
+===== SET049 =====
+
+--- SET049/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4049
+Date: 2027-01-16
+Vendor: Riverbend Packaging Inc.
+Item: Hex bolts, pail
+Quantity: 140
+Unit Price: $370.00
+Payment Terms: Net 30
+
+--- SET049/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7049
+PO Number: PO-4049
+Date Received: 2027-01-23
+Vendor: Riverbend Packaging Inc.
+Item: Hex bolts, pail
+Quantity Received: 140
+Received By: Warehouse
+
+--- SET049/invoice.txt ---
+INVOICE
+Invoice Number: INV-145049
+PO Number: PO-4049
+Invoice Date: 2027-01-25
+Vendor: Riverbend Packaging Inc.
+Item: Hex bolts, pail
+Quantity: 140
+Unit Price: $370.00
+
+===== SET050 =====
+
+--- SET050/purchase_order.txt ---
+PURCHASE ORDER
+PO Number: PO-4050
+Date: 2027-02-07
+Vendor: Bluewater Janitorial Ltd.
+Item: LED panel light
+Quantity: 20
+Unit Price: $340.00
+Payment Terms: Net 30
+
+--- SET050/receiving_report.txt ---
+RECEIVING REPORT
+Report Number: RR-7050
+PO Number: PO-4050
+Date Received: 2027-02-14
+Vendor: Bluewater Janitorial Ltd.
+Item: LED panel light
+Quantity Received: 20
+Received By: Warehouse
+
+--- SET050/invoice.txt ---
+INVOICE
+Invoice Number: INV-472050
+PO Number: PO-4050
+Invoice Date: 2027-02-16
+Vendor: Lakeshore Electrical Limited
+Item: LED panel light
+Quantity: 20
+Unit Price: $340.00

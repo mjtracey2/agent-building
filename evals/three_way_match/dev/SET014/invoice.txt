@@ -1,0 +1,8 @@
+INVOICE
+Invoice Number: INV-995014
+PO Number: PO-4014
+Invoice Date: 2027-02-11
+Vendor: Bluewater Janitorial Ltd.
+Item: LED panel light
+Quantity: 75
+Unit Price: $180.00

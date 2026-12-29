@@ -1,0 +1,8 @@
+INVOICE
+Invoice Number: INV-125040
+PO Number: PO-4040
+Invoice Date: 2027-01-24
+Vendor: Maple Crest Industrial Corp.
+Item: Toner cartridge
+Quantity: 95
+Unit Price: $110.00

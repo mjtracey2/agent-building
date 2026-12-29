@@ -1,0 +1,8 @@
+PURCHASE ORDER
+PO Number: PO-4023
+Date: 2027-01-09
+Vendor: Maple Crest Industrial Corp.
+Item: Work gloves, box
+Quantity: 35
+Unit Price: $330.00
+Payment Terms: Net 30

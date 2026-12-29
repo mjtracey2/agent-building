@@ -1,0 +1,8 @@
+PURCHASE ORDER
+PO Number: PO-4002
+Date: 2027-01-12
+Vendor: Ironwood Fasteners Inc.
+Item: Work gloves, box
+Quantity: 40
+Unit Price: $350.00
+Payment Terms: Net 30

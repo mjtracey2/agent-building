@@ -1,0 +1,8 @@
+RECEIVING REPORT
+Report Number: RR-7001
+PO Number: PO-4001
+Date Received: 2027-01-26
+Vendor: Pinehurst Safety Products Inc.
+Item: Shipping cartons, bundle
+Quantity Received: 95
+Received By: Warehouse

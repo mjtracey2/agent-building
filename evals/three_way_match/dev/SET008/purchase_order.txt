@@ -1,0 +1,8 @@
+PURCHASE ORDER
+PO Number: PO-4008
+Date: 2027-01-19
+Vendor: Copperfield Tooling Corporation
+Item: Hex bolts, pail
+Quantity: 40
+Unit Price: $330.00
+Payment Terms: Net 30
