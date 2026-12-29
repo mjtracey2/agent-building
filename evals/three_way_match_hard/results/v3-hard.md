@@ -1,0 +1,17 @@
+# Haiku 5.5 Medium
+
+| PO Number | Invoice Number | Exception Type | Expected Value | Actual Value | Evidence |
+|---|---|---|---|---|---|
+| PO-6001 | INV-52001 | Unresolved: missing value | PO-6001 unit price $120.00 (SET101/purchase_order.txt) | Blank (SET101/invoice.txt, Unit Price) | SET101: INV-52001 unit price is empty, so the price cannot be compared. Human review required. |
+| PO-6002 | INV-52002 | Price | PO-6002 unit price $200.00 (SET102/purchase_order.txt) | INV-52002 unit price $204.20 (SET102/invoice.txt), variance +2.10% | SET102: INV-52002 unit price vs PO-6002 unit price; exceeds the 2% tolerance. |
+| PO-6004 | INV-52004 | Vendor mismatch | "Lakeshore Electrical Limited" (SET104/purchase_order.txt, Vendor) | "Lakeshore Electical Limited" (SET104/invoice.txt, Vendor) | SET104: INV-52004 vendor vs PO-6004 vendor. Misspelling, not an abbreviation variant. RR-8004 agrees with the PO. |
+| PO-6005 | INV-52005 | Unresolved: missing value | Quantity received: PO-6005 ordered 110 (SET105/purchase_order.txt); INV-52005 billed 110 (SET105/invoice.txt) | Blank (SET105/receiving_report.txt, Quantity Received) | SET105: RR-8005 quantity received is empty, so receipt cannot be compared. Human review required. |
+| PO-6003 | INV4817 | Duplicate invoice (probable; human review required) | SET103: INV-004817 (PO-6003, Ironwood Fasteners Inc., qty 60, $90.00) | SET107: INV4817 (PO-6003, Ironwood Fasteners Inc., qty 60, $90.00) | SET107: INV4817 invoice number vs SET103: INV-004817 invoice number. Same PO, vendor, quantity and price; the number format differs, so confirm against the source invoices. |
+| PO-6008 | INV-52008 | Unresolved: missing value | Vendor on RR-8008 (SET108/purchase_order.txt and invoice.txt both show Bluewater Janitorial Ltd.) | Blank (SET108/receiving_report.txt, Vendor) | SET108: RR-8008 vendor is empty, so the three-way vendor check is incomplete. Human review required. |
+| PO-6009 | INV-52009 | Vendor mismatch | "Maple Crest Industrial Corp." (SET109/purchase_order.txt, Vendor) | "Maple Ridge Industrial Corp." (SET109/invoice.txt, Vendor) | SET109: INV-52009 vendor vs PO-6009 vendor. RR-8009 agrees with the PO. |
+| PO-6010 | INV-004817 | Duplicate invoice | First copy: SET103 INV-004817 (PO-6003) | Second copy: SET110 INV-004817 (PO-6010, Riverbend Packaging Inc.) | SET110: INV-004817 invoice number vs SET103: INV-004817 invoice number. Same number billed again under a different PO and vendor; the second copy is the exception. |
+| PO-6011 | INV-52011 | Unresolved: missing value | Invoice quantity: PO-6011 ordered 95 (SET111/purchase_order.txt); RR-8011 received 95 (SET111/receiving_report.txt) | Blank (SET111/invoice.txt, Quantity) | SET111: INV-52011 quantity is empty, so the billed quantity cannot be compared. Human review required. |
+| PO-6013 | INV-52013 | Quantity | Ordered 130 (SET113/purchase_order.txt); received 130; billed 130 (SET113/invoice.txt) | Ordered 130; received 122 (SET113/receiving_report.txt, Quantity Received); billed 130 | SET113: RR-8013 quantity received vs PO-6013 quantity. No tolerance applies; 8 units were billed but not received. |
+| PO-6013 | INV-52013 | Unresolved: missing value | PO-6013 unit price $80.00 (SET113/purchase_order.txt) | Blank (SET113/invoice.txt, Unit Price) | SET113: INV-52013 unit price is empty, so the price cannot be compared. Human review required. |
+
+Human review: open each cited document, confirm the values, and record the conclusion, reviewer name and date for every row.

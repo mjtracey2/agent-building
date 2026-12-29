@@ -12,7 +12,7 @@ The three-way match test verifies consistency in unit price, quantity, and vendo
     Invoice - Quantity, Unit Price, Vendor, Invoice Number, PO Number
 
 # Steps:
-1. Check that all three documents exist. Record the missing document and skips the steps tied to the missing document.
+1. Check that all three documents exist. Record the missing document and skip the steps tied to the missing document.
 2. Compare the quantity billed with the quantity received and the quantity ordered for any difference.
 3. Compare the unit price between the invoice and PO for any difference.
 4. Compare the vendor name on the PO, receiving report and invoice within one set.
@@ -27,8 +27,9 @@ The three-way match test verifies consistency in unit price, quantity, and vendo
 1. Price: variance over 2%, either positive or negative
 2. Quantity: any mismatch, either positive or negative
 3. Missing receipt: invoiced with no receiving report
-4. Duplicate invoice: the same invoice billed twice, only the second copy is the exception
+4. Duplicate invoice: the same vendor AND the same invoice number (ignore dashes and leading zeros in the number). The same number from a different vendor is not a duplicate. Only the second copy is the exception.
 5. Vendor mismatch: the vendor isn't the same on all three documents (mismatches like "Limited" vs. "Ltd." or "Corporation" vs. "Corp." should not be flagged)
+6. Needs review: a field you need to compare is blank, or a vendor name looks like a misspelling (a letter or two off, not a different word). Never guess, and do not record Price, Quantity or Vendor mismatch for that field. Say what a person must check. Still record any other comparison that fails.
 
 # Output format:
 PO Number | Invoice Number | Exception Type | Expected Value | Actual Value | Evidence
